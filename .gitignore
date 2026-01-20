@@ -1,0 +1,20 @@
+# Exclude large PDF files that exceed GitHub limits (>100MB)
+mathematiques/1eres/A4/exercices/PYRAMIDE*.pdf
+*.lfs
+
+# IDE and OS files
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Logs
+*.log
+node_modules/
+
+# Cache
+*.cache
+.cache/
