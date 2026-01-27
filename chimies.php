@@ -43,7 +43,7 @@ require_once 'config.php';
 
 <!-- CONTENU -->
 <div class="container">
-    <h1>📘 Cours de Chimie</h1>
+    <h1>⚛️ Cours de Chimie</h1>
     <p class="subtitle">Sélectionnez le chapitre, l'exercice ou le corrigé</p>
 
     <!-- =================== 6e =================== -->
